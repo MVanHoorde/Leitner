@@ -222,3 +222,7 @@ python -m http.server 8000 --bind 127.0.0.1      # puis http://127.0.0.1:8000/re
 Chaque écran déclare sa porte (`porte: 'prof'` par défaut, `'eleve'` ou
 `'tous'`) ; le cloisonnement est appliqué au seul endroit qui route, dans
 `src/js/40-navigation.js`.
+
+## Droits
+
+© 2026 Loïc Van Hoorde. Tous droits réservés, hors bibliothèques de tiers : voir `LICENSE`.

@@ -1,0 +1,19 @@
+Boîte à cartes (Leitner)
+© 2026 Loïc Van Hoorde. Tous droits réservés.
+
+Ce dépôt est public pour permettre la mise en ligne de l'application. Cela ne
+vaut pas licence. Sauf accord écrit de l'auteur, il est interdit de copier,
+modifier, redistribuer, héberger ailleurs ou exploiter commercialement ce code
+et ces contenus, hors exceptions prévues par la loi et droits accordés aux
+utilisateurs de GitHub par ses conditions d'utilisation.
+
+L'utilisation de l'application en ligne à l'adresse fournie par l'auteur reste
+permise.
+
+Exceptions :
+- les bibliothèques de tiers (dossier vendor/ et leurs copies intégrées au
+  fichier HTML généré) gardent leur propre licence : KaTeX (MIT), pdf.js
+  (Apache 2.0).
+
+Conception, choix pédagogiques et validation : Loïc Van Hoorde. Développement
+et mise en forme assistés par Claude (Anthropic).
